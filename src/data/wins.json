@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-07-21",
-  "source": "manual",
+  "updated_at": "2026-11-29",
+  "source": "experience-bank",
   "wins": [
     {
-      "id": "log-2026-07-21-bef5f2",
-      "date": "2026-07-21",
-      "win": "Built a one-command win logger so accomplishments can update the portfolio without rewriting case studies",
-      "metric": "Tracking system",
-      "project_id": null,
-      "type": "highlight",
-      "detail": null
+      "id": "exp-2026-08-20-vanta-hq",
+      "date": "2026-08-20",
+      "win": "Ran on-site SF HQ workplace operations for Vanta via Cushman & Wakefield, coordinating ~100-monitor relocation bids, daily floor-by-floor SOP walkthroughs, and ~300-guest holiday party planning",
+      "metric": "3rd HQ move",
+      "project_id": "vanta-sf-hq-ops",
+      "type": "milestone",
+      "detail": "Owned SF pantry, Ramp spend, and Zip procurement approvals alongside Vanta's global workplace team."
     },
     {
-      "id": "seed-cushman-hq-move",
-      "date": "2026-07-01",
-      "win": "Coordinating the client's SF HQ relocation end-to-end — movers, monitor installs, building logistics, and move-day sequencing",
-      "metric": "3rd HQ move",
-      "project_id": null,
-      "type": "currently",
-      "detail": "Via Cushman & Wakefield for a security-compliance company's SF headquarters."
+      "id": "exp-2026-07-15-rho-electrical",
+      "date": "2026-07-15",
+      "win": "Resolved a ~$9K electrical overquote dispute across 44 lighting fixtures at Rho while preserving UL certification and avoiding schedule delays",
+      "metric": "~$9K dispute resolved",
+      "project_id": "fintech-hq-build-out",
+      "type": "milestone",
+      "detail": "Pushed for transparent line-item pricing and resolved a 44-fixture delivery issue with vendor and electrician."
     },
     {
       "id": "seed-fintech-build-out",
@@ -27,16 +27,34 @@
       "metric": "13K sq ft · no GC",
       "project_id": "fintech-hq-build-out",
       "type": "milestone",
-      "detail": "15 vendors across electrical, flooring, HVAC, AV, lighting, and millwork."
+      "detail": "Directed 15 vendors across electrical, flooring, HVAC, AV, lighting, and millwork from shell to operational."
     },
     {
-      "id": "seed-bridge-move",
-      "date": "2025-05-01",
-      "win": "Relocated BRIDGE Housing's ~300-person HQ with zero downtime, 17% under budget",
-      "metric": "Zero downtime",
-      "project_id": "bridge-hq-relocation",
+      "id": "exp-2026-06-15-rho-ai-edu",
+      "date": "2026-06-15",
+      "win": "Started an internal AI education effort at Rho built on Anthropic certification basics to help teammates adopt practical AI workflows",
+      "metric": "Internal AI enablement",
+      "project_id": null,
+      "type": "highlight",
+      "detail": "Paired practical workflow demos with foundational AI certification concepts."
+    },
+    {
+      "id": "exp-2026-05-20-rho-savings",
+      "date": "2026-05-20",
+      "win": "Saved ~$3K via a surface-mounted ConnecTrac power-track switch on Floor 3 and caught a ~$1K design-firm invoice overcharge by auditing meeting logs",
+      "metric": "~$4K saved/recovered",
+      "project_id": "vendor-budget-ops",
+      "type": "highlight",
+      "detail": "Cross-referenced billed design hours against Granola and calendar records."
+    },
+    {
+      "id": "exp-2025-11-15-klaviyo-remodel",
+      "date": "2025-11-15",
+      "win": "Delivered Klaviyo's modular SF event-space remodel $30K under budget, covering AV install, city electrical permits, and cross-country furniture sourcing",
+      "metric": "$30K under budget",
+      "project_id": "klaviyo-office-redesign",
       "type": "milestone",
-      "detail": "Furniture, IT, and movers sequenced around a hard Monday return-to-office."
+      "detail": "Supports All-Hands, off-sites, and client events for 200+ employees."
     },
     {
       "id": "seed-coi-tracker",
@@ -48,13 +66,49 @@
       "detail": "Monday.com automations chase renewals and file certificates without a spreadsheet chase."
     },
     {
+      "id": "exp-2025-09-01-klaviyo-tickets",
+      "date": "2025-09-01",
+      "win": "Restructured Klaviyo facilities ticketing across Jira and Freshworks into a single intake, cutting Office Support ticket volume by ~20%",
+      "metric": "~20% fewer tickets",
+      "project_id": "klaviyo-office-redesign",
+      "type": "highlight",
+      "detail": "Eliminated duplicate auto-routing loops and documented core SF site processes in a reusable SOP."
+    },
+    {
+      "id": "seed-bridge-move",
+      "date": "2025-05-01",
+      "win": "Relocated BRIDGE Housing's ~300-person HQ with zero downtime, 17% under budget on a $1.2M budget",
+      "metric": "17% under · zero downtime",
+      "project_id": "bridge-hq-relocation",
+      "type": "milestone",
+      "detail": "Furniture, IT, and movers sequenced around a hard Monday return-to-office from 550 to 350 California."
+    },
+    {
+      "id": "exp-2025-03-15-bridge-records",
+      "date": "2025-03-15",
+      "win": "Led BRIDGE Housing's records migration off Iron Mountain to SOC 2/HIPAA-certified Corodata, cutting annual storage spend by 50%+ and negotiating ~10% off exit fees",
+      "metric": "50%+ spend cut",
+      "project_id": "bridge-records-migration",
+      "type": "milestone",
+      "detail": "Consolidated scattered property boxes across all sites into tiered self-serve portal access."
+    },
+    {
       "id": "seed-bridge-amenities",
       "date": "2025-01-15",
-      "win": "Built BRIDGE's concessions and engagement program that lifted in-office attendance 35%",
+      "win": "Built BRIDGE's concessions and engagement program that lifted in-office attendance 35% and tripled break-room value (~$6K value on a $2K/month budget)",
       "metric": "35% attendance lift",
       "project_id": "bridge-amenity-program",
       "type": "highlight",
-      "detail": "Programmed from what actually brought people into the office."
+      "detail": "Switched from marked-up snacks to direct Costco purchasing on the same flat monthly budget."
+    },
+    {
+      "id": "exp-2023-11-01-werqwise-optisigns",
+      "date": "2023-11-01",
+      "win": "Replaced legacy digital signage at Werqwise with OptiSigns (~$15K/year saved across 3 locations) and repurposed kiosks into Matterport digital twins driving 10%+ more sales tours",
+      "metric": "~$15K/yr saved",
+      "project_id": "optisign-werqwise",
+      "type": "milestone",
+      "detail": "Scaled from SF to San Mateo and the UK with individual logins and full team documentation."
     }
   ]
 }

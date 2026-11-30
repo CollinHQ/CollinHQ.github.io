@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "vite",
     "test": "node --test scripts/*.test.mjs",
-    "build": "npm test && npm run check:privacy && vite build",
+    "build": "npm test && npm run check:privacy && vite build && npm run check:privacy",
     "check:privacy": "node scripts/check-public-privacy.mjs",
     "preview": "vite preview",
     "sync:wins": "node scripts/sync-wins-from-notion.mjs",

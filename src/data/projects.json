@@ -3,11 +3,12 @@
     "id": "vanta-sf-hq-ops",
     "icon": "🏢",
     "title": "Vanta SF HQ Workplace Ops & Relocation",
-    "status": "In Progress",
+    "status": "Completed",
+    "completion_target": "Completed August 2026",
     "company": "Cushman & Wakefield · Vanta",
     "location": "San Francisco, CA",
     "role": "On-site workplace coordinator for Vanta's SF headquarters via Cushman & Wakefield",
-    "description": "Run daily workplace operations for Vanta's SF headquarters on behalf of Cushman & Wakefield, while coordinating the HQ relocation end-to-end — movers, ~100 workstation monitors, building logistics — and owning vendor/spend, space readiness, and a ~300-guest holiday party.",
+    "description": "Ran daily workplace operations for Vanta's SF headquarters on behalf of Cushman & Wakefield, coordinating the HQ relocation end-to-end (movers, ~100 workstation monitors, building logistics) while owning vendor/spend, space readiness, and ~300-guest holiday party planning.",
     "tags": [
       "Office Move",
       "Vendor Mgmt",
@@ -15,11 +16,11 @@
       "Events"
     ],
     "key_highlights": [
-      "Coordinating Vanta's SF headquarters relocation: mover and installation bids for ~100 workstation monitors, building logistics, and move-day sequencing",
-      "Own the vendor and spend stack for the office: pantry and snack program, procurement approvals, and corporate-card spend",
+      "Coordinated Vanta's SF headquarters relocation: mover and installation bids for ~100 workstation monitors, building logistics, and move-day sequencing",
+      "Owned the vendor and spend stack for the office: pantry and snack program, procurement approvals (Zip), and corporate-card spend (Ramp)",
       "Built the daily space-readiness routine: recurring walkthroughs with a formal SOP checklist covering every floor",
-      "Planning a ~300-guest company holiday party end-to-end, from venue sourcing through production",
-      "Partner with Vanta's global workplace team while running the SF site on the ground"
+      "Planned a ~300-guest Vanta company holiday party end-to-end, from venue sourcing through production",
+      "Partnered with Vanta's global workplace team while running the SF site on the ground"
     ],
     "numbers": {
       "workstation_monitors": "~100",
@@ -38,8 +39,12 @@
       "Holiday party venue or production (when allowed)",
       "Anonymized walkthrough SOP checklist screenshot"
     ],
-    "milestones_completed": [],
-    "case_study_ready": false
+    "milestones_completed": [
+      "Built and rolled out floor-by-floor daily space-readiness SOP checklist across Vanta's SF HQ",
+      "Gathered and leveled mover and workstation monitor installation bids (~100 monitors) for HQ relocation",
+      "Owned SF pantry, Ramp spend, and Zip procurement approvals in coordination with Vanta's global team"
+    ],
+    "case_study_ready": true
   },
   {
     "id": "fintech-hq-build-out",
@@ -59,16 +64,16 @@
       "Space Design"
     ],
     "key_highlights": [
-      "Driving 15 construction vendors at once across electrical, flooring, HVAC, AV, lighting, and millwork",
-      "Solved a Floor 3 structural blocker by proposing a surface-mounted ConnecTrac alternative",
-      "Sequenced vendor dependencies to keep concurrent workstreams from colliding",
-      "Caught billing discrepancies by auditing design firm invoices against the calendar",
+      "Directed 15 construction vendors at once across electrical, flooring, HVAC, AV, lighting, and millwork",
+      "Resolved a ~$9K electrical overquote dispute across 44 lighting fixtures and saved ~$3K via a surface-mounted ConnecTrac alternative on Floor 3",
+      "Sequenced vendor dependencies to keep concurrent workstreams from colliding across 13,000 sq ft",
+      "Caught a ~$1K design-firm overcharge by auditing billed meeting hours against calendar and Granola records",
       "Built a Notion tracker with Granola integration for real-time meeting capture"
     ],
     "numbers": {
       "floors_managed": 3,
       "construction_vendors": "15",
-      "light_fixtures_coordinated": 45
+      "light_fixtures_coordinated": 44
     },
     "outcome_headline": { "value": "13,000", "label": "Sq ft built out" },
     "images": {
@@ -346,7 +351,7 @@
       "BRIDGE holiday party on a $5,000 budget for ~200 invited: brought it in-house with trusted bartenders, crowd-sourced catering, a photo booth, and a theme",
       "Pulled event permits in person with a consultant and booked a headline DJ (green room, sound engineer, full AV) for a startup HQ launch",
       "Ran member events end-to-end at Werqwise, from food to close-down reset; started a Klaviyo end-of-day happy hour that still runs today",
-      "Currently planning a ~300-guest company holiday party end-to-end, from venue sourcing through production"
+      "Planned a ~300-guest company holiday party for Vanta end-to-end, from venue sourcing through production"
     ],
     "numbers": {
       "flagship_guests": "428",
@@ -429,9 +434,9 @@
     "id": "office-ops-playbook",
     "icon": "🗂️",
     "title": "Office Operations Playbook",
-    "status": "In Progress",
+    "status": "Ongoing",
     "role": "Process builder for scalable office operations",
-    "description": "Developing repeatable processes and documentation for standing up new office locations — covering shipping, building policies, vendor setup, and space planning. Applied across SF and NYC offices.",
+    "description": "Developing repeatable, tool-agnostic processes and documentation for standing up new office locations, covering shipping, building policies, vendor setup, and space planning across multi-office footprints.",
     "tags": [
       "Process",
       "Documentation",
@@ -457,9 +462,11 @@
     "id": "aesthetic-space-design",
     "icon": "🎨",
     "title": "Aesthetic & Space Design",
-    "status": "In Progress",
+    "status": "Completed",
+    "completion_target": "Completed July 2026",
+    "company": "Rho",
     "role": "Space planning and design coordination lead",
-    "description": "Coordinated the complete aesthetic transformation of Rho's SF office across 3 floors, translating design firm concepts into actionable contractor specs and on-the-ground execution. Managed material selections, fixture specifications, lighting design, branding elements, and spatial layout decisions while balancing budget constraints and aggressive construction timelines.",
+    "description": "Coordinated the complete aesthetic transformation of Rho's 13,000 sq ft SF office across 3 floors, translating design firm concepts into actionable contractor specs and on-the-ground execution. Managed material selections, fixture specifications, lighting design, branding elements, and spatial layout decisions while balancing budget constraints and aggressive construction timelines.",
     "tags": [
       "Design",
       "Space Planning",
@@ -468,8 +475,8 @@
     "key_highlights": [
       "Designed open office floor plan on Floor 3: sales floor, conference rooms, kitchen, phone booths",
       "Transformed Floor 1 into communal co-working/client event space featuring exposed brick walls",
-      "Selected and coordinated 45 pendant light fixtures with Lutron Vive wireless 4-zone switch system",
-      "Chose perforated black metal panels (1/8\" round hole pattern) for glass partitions — balancing privacy and transparency",
+      "Selected and coordinated 44 pendant light fixtures with Lutron Vive wireless 4-zone switch system",
+      "Chose perforated black metal panels (1/8\" round hole pattern) for glass partitions, balancing privacy and transparency",
       "Managed kitchen design: white modern cabinetry, dark countertops, blue accent lighting, stainless appliances",
       "Coordinated building signage: illuminated blade sign (exterior), metal company logo with LED backlighting (interior), vinyl on partitions",
       "Placed 7 phone booths around existing furniture layout",
@@ -480,7 +487,7 @@
     "numbers": {
       "floors_redesigned": 3,
       "people_served": "~25",
-      "pendant_lights": 45,
+      "pendant_lights": 44,
       "lutron_zones": 4,
       "phone_booths": 7
     },

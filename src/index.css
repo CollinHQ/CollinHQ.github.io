@@ -66,3 +66,34 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Clean print formatting for /resume and /experience */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+
+  nav,
+  footer,
+  .bg-grain,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .print-resume-shell {
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  .print-resume-card {
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+}

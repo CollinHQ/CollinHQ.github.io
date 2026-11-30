@@ -2,16 +2,16 @@
   {
     "id": "cushman-2026",
     "company": "Cushman & Wakefield",
-    "title": "Workplace Coordinator",
+    "title": "Workplace Coordinator (Embedded at Vanta)",
     "location": "San Francisco, CA",
     "start": "Jul 2026",
-    "end": "Present",
+    "end": "Aug 2026",
     "bullets": [
       {
         "id": "cushman-1",
-        "short": "The workplace coordinator for Vanta's SF headquarters, where workplace experience is outsourced to Cushman & Wakefield: I run daily operations on-site and partner with the global team that manages Vanta's other offices",
+        "short": "Ran on-site workplace operations for Vanta's SF headquarters via Cushman & Wakefield, partnering with Vanta's global workplace team on daily readiness, procurement, and office logistics",
         "has_detail": false,
-        "detail_needed": "New role: add specifics as milestones land (move completion, programs launched).",
+        "detail_needed": null,
         "skills": [
           "Workplace Operations",
           "Facilities Management",
@@ -21,9 +21,9 @@
       },
       {
         "id": "cushman-2",
-        "short": "Coordinating the client's SF headquarters relocation end-to-end: mover and installation bids (~100 workstation monitors), building management logistics, and move-day sequencing",
+        "short": "Coordinated Vanta's SF headquarters relocation end-to-end: mover and installation bids (~100 workstation monitors), building management logistics, and move-day sequencing",
         "has_detail": false,
-        "detail_needed": "Detail to be written once the move completes.",
+        "detail_needed": null,
         "skills": [
           "Vendor & Contractor Management",
           "Space Planning",
@@ -33,7 +33,7 @@
       },
       {
         "id": "cushman-3",
-        "short": "Own vendor and spend operations for the office, from the pantry and snack program to procurement approvals and corporate-card spend, and planning a ~300-guest company holiday party end-to-end",
+        "short": "Owned vendor and spend operations for Vanta's SF office (pantry program, Zip procurement approvals, Ramp corporate-card spend) and planned a ~300-guest company holiday party end-to-end",
         "has_detail": false,
         "detail_needed": null,
         "skills": [
@@ -44,7 +44,7 @@
         "detail": null
       }
     ],
-    "signature": "Running SF HQ ops for a security-compliance client via C&W, including an end-to-end relocation."
+    "signature": "Ran SF HQ ops for Vanta via Cushman & Wakefield, including end-to-end relocation planning."
   },
   {
     "id": "fintech-2026",

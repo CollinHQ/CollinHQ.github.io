@@ -13,11 +13,13 @@ import test from 'node:test'
 
 import {
   publicRepositoryFiles,
+  scanDistDirectory,
   scanPublicFiles,
   scanRepository,
 } from './check-public-privacy.mjs'
 
 const syntheticObjectId = '1a2b3c4d'.repeat(4)
+const decode = (b64) => Buffer.from(b64, 'base64').toString('utf8')
 
 function fixtureDirectory(t) {
   const directory = mkdtempSync(join(tmpdir(), 'portfolio-privacy-'))
@@ -177,4 +179,101 @@ test('fails closed when Git cannot determine public eligibility', (t) => {
     () => publicRepositoryFiles(directory),
     /Git could not determine the public repository file set/,
   )
+})
+
+test('allows Vanta publicly while blocking stealth employer, funding, buildout figures, addresses, and coworkers in public paths', (t) => {
+  const directory = fixtureDirectory(t)
+  mkdirSync(join(directory, 'src', 'data'), { recursive: true })
+  writeFileSync(join(directory, 'src/data/vanta-ok.json'), '{"client":"Vanta"}\n')
+  assert.deepEqual(scanPublicFiles(directory, ['src/data/vanta-ok.json']), [])
+
+  const samples = [
+    decode('UHJpb3IgQ29tcHV0ZXJz'),
+    decode('UHJpb3IgTGFi'),
+    decode('Y29udGludWFsIGxlYXJuaW5n'),
+    decode('U2VyaWVzIEE='),
+    decode('JDQyMEs='),
+    decode('NDIwSw=='),
+    decode('MzIgUGVhcmwgU3RyZWV0'),
+    decode('MjM4IE1haW4gU3Q='),
+    decode('NzQgQnJhZHkgU3Q='),
+    decode('RmVsaXg='),
+    decode('U2hpcmluZQ=='),
+    decode('Q29yZSBQYXJr'),
+    decode('TWFyYyBNYXRoaWV1'),
+    decode('UnlhbiBCb2xkaQ=='),
+    decode('RXJpYyBMYWNvc3Nl'),
+  ]
+
+  samples.forEach((sample, idx) => {
+    const rel = `src/data/sample-${idx}.json`
+    writeFileSync(join(directory, rel), `{"text":"${sample}"}\n`)
+    const violations = scanPublicFiles(directory, [rel])
+    assert.ok(violations.length >= 1, `expected violation for sample #${idx}`)
+    assert.doesNotMatch(violations.join('\n'), new RegExp(sample.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'))
+  })
+})
+
+test('allows San Francisco while rejecting standalone guarded coworker name', (t) => {
+  const directory = fixtureDirectory(t)
+  mkdirSync(join(directory, 'src', 'data'), { recursive: true })
+  writeFileSync(join(directory, 'src/data/ok.json'), '{"location":"San Francisco, CA"}\n')
+  assert.deepEqual(scanPublicFiles(directory, ['src/data/ok.json']), [])
+
+  writeFileSync(join(directory, 'src/data/bad.json'), '{"note":"Met with Francisco today"}\n')
+  const violations = scanPublicFiles(directory, ['src/data/bad.json'])
+  assert.equal(violations.length, 1)
+  assert.match(violations[0], /restricted confidential term/)
+})
+
+test('blocks personal Notion domains, work emails, unauthorized emails, and phone numbers', (t) => {
+  const directory = fixtureDirectory(t)
+  mkdirSync(join(directory, 'docs'), { recursive: true })
+  mkdirSync(join(directory, 'src', 'data'), { recursive: true })
+
+  writeFileSync(join(directory, 'docs/guide.md'), `${decode('aHR0cHM6Ly93d3cubm90aW9uLnNvL215LWludGVncmF0aW9ucw==')}\n`)
+  assert.match(
+    scanPublicFiles(directory, ['docs/guide.md']).join('\n'),
+    /personal Notion URL/,
+  )
+
+  writeFileSync(join(directory, 'src/data/work.json'), `{"email":"${decode('b3BzQHByaW9yY29tcHV0ZXJzLmFp')}"}\n`)
+  assert.match(
+    scanPublicFiles(directory, ['src/data/work.json']).join('\n'),
+    /restricted (?:email address|confidential term)/,
+  )
+
+  writeFileSync(join(directory, 'src/data/other.json'), `{"email":"${decode('cHJpdmF0ZS5wZXJzb25AZ21haWwuY29t')}"}\n`)
+  assert.match(
+    scanPublicFiles(directory, ['src/data/other.json']).join('\n'),
+    /restricted email address/,
+  )
+
+  writeFileSync(join(directory, 'src/data/phone.json'), `{"tel":"${decode('NDE1LTU1NS0wMTk5')}"}\n`)
+  assert.match(
+    scanPublicFiles(directory, ['src/data/phone.json']).join('\n'),
+    /personal phone number/,
+  )
+
+  // Public contact email is allowed only in src/data/about.json (and compiled dist/).
+  writeFileSync(join(directory, 'src/data/about.json'), `{"email":"${decode('Y29sbGluYnJvd244MjhAZ21haWwuY29t')}"}\n`)
+  assert.deepEqual(scanPublicFiles(directory, ['src/data/about.json']), [])
+})
+
+test('scans built dist/ directory even when gitignored and catches leaked confidential terms', (t) => {
+  const directory = fixtureDirectory(t)
+  initializeRepository(directory)
+  mkdirSync(join(directory, 'dist', 'assets'), { recursive: true })
+  writeFileSync(join(directory, '.gitignore'), 'dist/\n')
+  writeFileSync(join(directory, 'safe.txt'), 'safe\n')
+  writeFileSync(join(directory, 'dist/assets/index.js'), `const x = "${decode('UHJpb3IgQ29tcHV0ZXJz')}";\n`)
+  execFileSync('git', ['add', '.gitignore', 'safe.txt'], { cwd: directory })
+
+  const distViolations = scanDistDirectory(directory)
+  assert.equal(distViolations.length, 1)
+  assert.match(distViolations[0], /built dist content/)
+
+  const repoViolations = scanRepository(directory)
+  assert.equal(repoViolations.length, 1)
+  assert.match(repoViolations[0], /built dist content/)
 })
